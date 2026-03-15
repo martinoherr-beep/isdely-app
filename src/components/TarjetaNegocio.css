@@ -1,0 +1,170 @@
+/* --- TarjetaNegocio.css Actualizado --- */
+
+.tarjeta-container {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+  width: 100%; /* Ocupa el ancho completo que le da la grid */
+  max-width: 320px; /* Pero no se hace más ancha que esto */
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto; /* Asegura que la tarjeta misma esté centrada si su ancho es menor que la columna */
+}
+
+.tarjeta-container:hover {
+  transform: translateY(-5px);
+}
+
+.tarjeta-imagen {
+  position: relative;
+  height: 180px;
+}
+
+.tarjeta-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge-categoria {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4757;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+}
+
+/* Para centrar todo el contenido de texto */
+.tarjeta-info {
+  padding: 1.5rem;
+  display: flex; /* Nuevo: usamos flex para centrar el contenido */
+  flex-direction: column;
+  align-items: center; /* Centra horizontalmente todo el texto y botones */
+  text-align: center; /* Centra el texto de varias líneas */
+}
+
+.descripcion {
+  color: #555;
+  font-size: 0.9rem;
+  margin: 10px 0;
+}
+
+/* Centrar la fila de ubicación */
+.ubicacion-row {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* NUEVO: Centra la ubicación */
+  gap: 5px;
+  margin-bottom: 15px;
+  font-size: 0.85rem;
+  color: #777;
+  width: 100%; /* Para que centre respecto a todo el ancho */
+}
+
+.btn-ubicacion {
+  background: #2f3542;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  font-weight: bold;
+}
+
+.btn-ubicacion:hover {
+  background: #57606f;
+}
+.btn-favorito {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: all 0.2s;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.btn-favorito.activo {
+  background: white;
+  transform: scale(1.1);
+}
+
+.btn-favorito:hover {
+  transform: scale(1.2);
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 400px;
+  position: relative;
+  color: #333;
+}
+
+.btn-cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+
+.producto-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.btn-whatsapp-modal {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-menu {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}

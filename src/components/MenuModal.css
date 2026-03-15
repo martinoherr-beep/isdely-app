@@ -1,0 +1,96 @@
+/* src/components/MenuModal.css */
+
+.modal-overlay {
+  /* Fix: Asegura que cubra TODA la pantalla sin importar el scroll */
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  
+  /* El fondo oscuro */
+  background-color: rgba(0, 0, 0, 0.8) !important;
+  
+  /* Centrado total */
+  display: flex !important;
+  justify-content: center;
+  align-items: center;
+  
+  /* El número más alto para que esté por encima de las tarjetas */
+  z-index: 99999 !important; 
+  
+  /* Efecto borroso de fondo */
+  backdrop-filter: blur(5px);
+}
+
+.modal-content {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 450px;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  color: #333; /* Texto oscuro para que se lea */
+  animation: aparecer 0.3s ease-out;
+}
+
+@keyframes aparecer {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.btn-cerrar {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #eee;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  z-index: 100001;
+}
+
+/* Estilos para que los productos se vean bien dentro del modal */
+.producto-item-carrito {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.controles-cantidad {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.controles-cantidad button {
+  width: 30px;
+  height: 30px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  background: #f8f9fa;
+  cursor: pointer;
+}
+
+.btn-enviar-pedido {
+  width: 100%;
+  padding: 15px;
+  background: #25D366;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+}

@@ -1,0 +1,169 @@
+/* --- App.css COMPLETO Y CENTRADO --- */
+
+/* Contenedor principal */
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra todo el contenido hijo horizontalmente */
+  min-height: 100vh;
+}
+
+/* Encabezado */
+.header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Sección de Buscador y Filtros */
+.filtros-section {
+  width: 100%;
+  max-width: 600px; /* Limita el ancho para que no se vea gigante */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
+}
+
+.search-input {
+  padding: 14px 25px;
+  width: 100%;
+  border: 2px solid #333; /* Un borde más marcado como en tu captura */
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #222; /* Fondo oscuro como tu captura */
+  color: white;
+}
+
+.categorias-container {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center; /* Centra los botones de categorías */
+}
+
+.btn-filtro {
+  padding: 8px 16px;
+  border: 1px solid #555;
+  background: #333;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-filtro.active, .btn-filtro:hover {
+  background: #ff4757;
+  border-color: #ff4757;
+}
+
+/* LA CUADRÍCULA DE TARJETAS */
+.grid-negocios {
+  display: grid;
+  /* Esto crea columnas que se ajustan solas y se centran */
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  justify-content: center; /* Centra la grid en la pantalla */
+  justify-items: center;    /* Centra cada tarjeta en su propia celda */
+}
+
+.no-results {
+  color: #888;
+  margin-top: 2rem;
+  font-style: italic;
+}
+/* Animación para las tarjetas */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tarjeta-container {
+  /* ... tus estilos anteriores ... */
+  animation: fadeInUp 0.5s ease backwards;
+}
+.controles-filtro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn-ver-favoritos {
+  padding: 10px 20px;
+  border: 2px solid #ff4757;
+  background: transparent;
+  color: #ff4757;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.btn-ver-favoritos.active {
+  background: #ff4757;
+  color: white;
+}
+
+.btn-ver-favoritos:hover {
+  transform: scale(1.05);
+}
+.acciones-botones {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  margin-top: auto;
+}
+
+.btn-secundario {
+  background: #f1f2f6;
+  color: #2f3542;
+  border: 1px solid #dfe4ea;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-whatsapp {
+  background: #25D366; /* Color oficial de WhatsApp */
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background 0.3s;
+}
+
+.btn-whatsapp:hover {
+  background: #128C7E;
+  transform: translateY(-2px);
+}
+
+.btn-whatsapp span {
+  font-size: 1.2rem;
+}
